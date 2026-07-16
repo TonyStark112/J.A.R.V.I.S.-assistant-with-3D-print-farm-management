@@ -104,3 +104,6 @@ Short version:
 | Raspberry Pi 4 Model B (2GB) | Print Farm Manager |
 | Jetson Orin Nano (8GB, Super) | JARVIS voice assistant |
 | TP-Link Tapo Mini smart plug | Printer power control (not yet networked in) |
+
+project video
+https://drive.google.com/drive/folders/1-VxXPtXRhIVa9qmwxg50J19wen4kBEsv?usp=sharing
